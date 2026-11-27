@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — household budget</title>
+<meta name="description" content="A household budget that runs entirely in your browser: income and spending, category charts, a 50/30/20 plan and savings goals.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">Hearth <span class="brand-amp">&amp;</span> Ledger</span>
+    </a>
+    <div class="month-picker" role="group" aria-label="Budget month">
+      <button type="button" id="month-prev" class="month-btn" aria-label="Previous month">‹</button>
+      <label class="month-label"><span class="sr-only">Month</span>
+        <input type="month" id="month-input">
+      </label>
+      <button type="button" id="month-next" class="month-btn" aria-label="Next month">›</button>
+    </div>
+  </div>
+  <nav class="site-nav" aria-label="Budget sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/ledger" data-route="ledger">Ledger</a>
+    <a href="#/categories" data-route="categories">Categories</a>
+    <a href="#/plan" data-route="plan">50/30/20 plan</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/guide" data-route="guide">Guide &amp; data</a>
+  </nav>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p id="footer-note">Your figures stay on this device, in your browser's local storage. Nothing is sent anywhere.</p>
+  <p class="footer-links">
+    <a href="#/ledger">Add an entry</a> ·
+    <a href="#/plan">Check the 50/30/20 balance</a> ·
+    <a href="#/guide">Export or import your data</a>
+  </p>
+</footer>
+</body>
+</html>
